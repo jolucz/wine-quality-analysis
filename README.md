@@ -1,5 +1,3 @@
-# wine-quality-analysis
-SQL &amp; Excel analysis of red wine quality
 ## Wine Quality Analysis
 
 **Tools:** SQL (SQLite), Microsoft Excel
