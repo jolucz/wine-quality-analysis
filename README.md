@@ -9,7 +9,7 @@
 **Key Findings:**
 - Most common quality rating: 5
 - Good wines (quality 6+) have higher fixed acidity than bad wines
-- X samples had pH outside normal range (below 3.0)
+- 156 samples had pH outside normal range (below 3.0)
 
 **Files:**
 - queries.sql — SQL queries
